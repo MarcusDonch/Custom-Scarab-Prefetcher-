@@ -58,6 +58,7 @@
 #include "prefetcher/pref_ghb.h"
 #include "prefetcher/pref_markov.h"
 #include "prefetcher/pref_phase.h"
+#include "prefetcher/pref_indirect.h"
 
 #include "cmp_model.h"
 #include "dcache_stage.h"

@@ -84,6 +84,7 @@ HWP pref_table [] = {
           pref_markov_umlc_miss,        		NULL,  	pref_markov_umlc_prefhit,   		
 	    pref_markov_ul1_miss, 		NULL,    pref_markov_ul1_prefhit  , NULL, NULL   }, 
 
+    { "indirect", NULL, pref_indirect_init, NULL, NULL, pref_indirect_dl0_miss, pref_indirect_dl0_hit, NULL, pref_indirect_umlc_miss, pref_indirect_umlc_hit, NULL, pref_indirect_ul1_miss, pref_indirect_ul1_hit, NULL, NULL, NULL },
     { NULL,  NULL,   		NULL,    		NULL,
                   NULL,
 		  NULL,        		NULL,      		NULL,      
