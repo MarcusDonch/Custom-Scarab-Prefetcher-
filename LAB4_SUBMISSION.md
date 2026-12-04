@@ -1,8 +1,10 @@
 # CSE 220 Lab 4 Submission — Hybrid Two-Level Prefetcher
 
-## Custom Prefetcher Source Files
-- `src/prefetcher/`: Custom L1 Two-Delta Stride + L1 Indirect Pair Table (`conf >= 5`, 4 KB page check) and L2 MLC 2DC signature path prefetcher with 8,192-cycle accuracy throttling
-- `src/CMakeLists.txt`: Build targets for custom prefetcher modules
+## Custom & Modified Prefetcher Files
+- `src/prefetcher/pref_indirect.c` (Added): Custom hybrid indirect prefetcher implementation (L1 Two-Delta Stride + Indirect Memory Prefetcher pair table)
+- `src/prefetcher/pref_indirect.h` (Added): Header declarations and hardware table structures for `pref_indirect`
+- `src/prefetcher/pref_common.c` (Modified): Registers and invokes the custom prefetcher within Scarab's common prefetcher interface
+- `src/prefetcher/pref_table.def` (Modified): Adds the custom prefetcher definition to Scarab's prefetcher lookup table
 
 ## Experiment Descriptor
 - `lab4_submission/lab4_partc.json`: Final Part C Scarab-infra experiment JSON descriptor
